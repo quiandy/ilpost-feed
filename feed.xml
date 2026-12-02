@@ -7,111 +7,105 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Wed, 02 Dec 2026 19:01:36 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 20:01:33 +0000</lastBuildDate>
     <item>
       <title>Le foto delle alluvioni disastrose nella Striscia di Gaza</title>
       <link>https://www.ilpost.it/2026/12/02/foto-alluvioni-striscia-di-gaza</link>
       <description>&lt;p&gt;&lt;em&gt;Pioggia e vento hanno di nuovo allagato tende e campi profughi, compromettendo le condizioni già precarie di chi ci vive&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/1796233307-AP26336530762948.jpg" alt="" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt="" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/1796233307-AP26336530762948.jpg" /&gt;&lt;/p&gt;
 &lt;p&gt;Dopo le &lt;a href="https://www.ilpost.it/2026/11/08/striscia-gaza-allagata-pioggia-sfollati/"&gt;alluvioni di inizio novembre&lt;/a&gt;, in questi giorni le grandi piogge nella Striscia di Gaza hanno di nuovo fatto grandi danni e aggravato le condizioni già molto precarie delle 2 milioni di persone che ci abitano. La stragrande maggioranza della popolazione è sfollata per via della guerra condotta da Israele e vive nelle tende dei campi profughi o in accampamenti temporanei: qui già in condizioni normali le persone faticano a proteggersi dal freddo e hanno accesso limitato a cibo, servizi igienici e acqua potabile. Secondo il governo di Gaza, controllato da Hamas, più di 20mila tende sono state allagate o danneggiate dalla pioggia e dai forti venti.&lt;/p&gt;
 &lt;p&gt;Il ministero della Salute di Gaza ha detto che le piogge hanno allagato anche gli ospedali, che hanno strutture compromesse dai bombardamenti di questi anni. Ha subito gravi danni anche l&amp;#8217;ospedale Nasser, che si trova a Khan Yunis, nel sud della Striscia di Gaza, ed è il più grande ancora funzionante nel territorio: ha dovuto sospendere i servizi di pronto soccorso e di radiologia.&lt;/p&gt;
 
- &lt;style&gt;
- .single-post-new article figure.split-gal-el .photo-container .arrow::after {
- content: 'LE ALTRE FOTO';
- }
- &lt;/style&gt;
  
- &lt;div id="gallery-new" class="split-gal"&gt;
+ 
+ &lt;div class="split-gal" id="gallery-new"&gt;
  &lt;figure class="split-gal-el"&gt;
  &lt;div class="photo-container"&gt;
  &lt;a href="https://www.ilpost.it/2026/12/02/foto-alluvioni-striscia-di-gaza/gaza-2-dicembre-2026-ap-photo-jehad-alshrafi/" title="vai alla fotogallery"&gt;
- &lt;img loading="lazy" decoding="async" width="400" height="267" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/400x267/1796232906-AP26336430448622.jpg" class="attachment-medium size-medium" alt="" srcset="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/400x267/1796232906-AP26336430448622.jpg 400w, https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/680x453/1796232906-AP26336430448622.jpg 680w, https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/768x512/1796232906-AP26336430448622.jpg 768w, https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/800x533/1796232906-AP26336430448622.jpg 800w, https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/1796232906-AP26336430448622.jpg 980w" sizes="(max-width: 400px) 100vw, 400px" /&gt;
- &lt;span class='arrow'&gt;&lt;/span&gt;
+ &lt;img alt="" class="attachment-medium size-medium" height="267" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/400x267/1796232906-AP26336430448622.jpg" width="400" /&gt;
+ &lt;span class="arrow"&gt;&lt;/span&gt;
  &lt;/a&gt;
  &lt;/div&gt;
- &lt;span class="caption" itemprop="caption"&gt;&lt;/span&gt;
+ &lt;span class="caption"&gt;&lt;/span&gt;
  &lt;/figure&gt;
- &lt;/div&gt;&lt;div id='gallery-2' class='gallery galleryid-3748635 gallery-columns-5 gallery-size-thumbnail'&gt;&lt;figure class='gallery-item'&gt;
- &lt;div class='gallery-icon landscape'&gt;
- &lt;a href='https://www.ilpost.it/2026/12/02/foto-alluvioni-striscia-di-gaza/gaza-2-dicembre-2026-ap-photo-jehad-alshrafi/'&gt;&lt;img loading="lazy" decoding="async" width="130" height="91" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/130x91/1796232906-AP26336430448622.jpg" class="attachment-thumbnail size-thumbnail" alt="" /&gt;&lt;/a&gt;
- &lt;/div&gt;&lt;/figure&gt;&lt;figure class='gallery-item'&gt;
- &lt;div class='gallery-icon landscape'&gt;
- &lt;a href='https://www.ilpost.it/2026/12/02/foto-alluvioni-striscia-di-gaza/nel-campo-profughi-di-khan-yunis-2-dicembre-2026-reuters-ramadan-abed/'&gt;&lt;img loading="lazy" decoding="async" width="130" height="91" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/130x91/1796232893-2026-12-02T112524Z_511236519_RC2LZOALDQP9_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA.jpg" class="attachment-thumbnail size-thumbnail" alt="" /&gt;&lt;/a&gt;
- &lt;/div&gt;&lt;/figure&gt;&lt;figure class='gallery-item'&gt;
- &lt;div class='gallery-icon landscape'&gt;
- &lt;a href='https://www.ilpost.it/2026/12/02/foto-alluvioni-striscia-di-gaza/2026-12-02t121542z_2123399330_rc2lzoafpkd5_rtrmadp_3_israel-palestinians-gaza/'&gt;&lt;img loading="lazy" decoding="async" width="130" height="91" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/130x91/1796232900-2026-12-02T121542Z_2123399330_RC2LZOAFPKD5_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA.jpg" class="attachment-thumbnail size-thumbnail" alt="" srcset="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/130x91/1796232900-2026-12-02T121542Z_2123399330_RC2LZOAFPKD5_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA.jpg 130w, https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/400x284/1796232900-2026-12-02T121542Z_2123399330_RC2LZOAFPKD5_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA.jpg 400w, https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/680x482/1796232900-2026-12-02T121542Z_2123399330_RC2LZOAFPKD5_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA.jpg 680w, https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/768x545/1796232900-2026-12-02T121542Z_2123399330_RC2LZOAFPKD5_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA.jpg 768w, https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/800x567/1796232900-2026-12-02T121542Z_2123399330_RC2LZOAFPKD5_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA.jpg 800w, https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/1796232900-2026-12-02T121542Z_2123399330_RC2LZOAFPKD5_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA.jpg 980w" sizes="(max-width: 130px) 100vw, 130px" /&gt;&lt;/a&gt;
- &lt;/div&gt;&lt;/figure&gt;&lt;figure class='gallery-item'&gt;
- &lt;div class='gallery-icon landscape'&gt;
- &lt;a href='https://www.ilpost.it/2026/12/02/foto-alluvioni-striscia-di-gaza/gaza-2-dicembre-2026-ap-photo-jehad-alshrafi-2/'&gt;&lt;img loading="lazy" decoding="async" width="130" height="91" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/130x91/1796232913-AP26336430478922.jpg" class="attachment-thumbnail size-thumbnail" alt="" /&gt;&lt;/a&gt;
- &lt;/div&gt;&lt;/figure&gt;&lt;figure class='gallery-item'&gt;
- &lt;div class='gallery-icon landscape'&gt;
- &lt;a href='https://www.ilpost.it/2026/12/02/foto-alluvioni-striscia-di-gaza/nel-campo-profughi-di-khan-yunis-2-dicembre-2026-ap-photo-abdel-kareem-hana-3/'&gt;&lt;img loading="lazy" decoding="async" width="130" height="91" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/130x91/1796232932-AP26336530808558.jpg" class="attachment-thumbnail size-thumbnail" alt="" /&gt;&lt;/a&gt;
- &lt;/div&gt;&lt;/figure&gt;&lt;figure class='gallery-item'&gt;
- &lt;div class='gallery-icon landscape'&gt;
- &lt;a href='https://www.ilpost.it/2026/12/02/foto-alluvioni-striscia-di-gaza/nel-campo-profughi-di-khan-yunis-2-dicembre-2026-ap-photo-abdel-kareem-hana/'&gt;&lt;img loading="lazy" decoding="async" width="130" height="91" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/130x91/1796232920-AP26336530761134.jpg" class="attachment-thumbnail size-thumbnail" alt="" /&gt;&lt;/a&gt;
- &lt;/div&gt;&lt;/figure&gt;&lt;figure class='gallery-item'&gt;
- &lt;div class='gallery-icon landscape'&gt;
- &lt;a href='https://www.ilpost.it/2026/12/02/foto-alluvioni-striscia-di-gaza/gaza-2-dicembre-ali-jadallah-anadolu-via-getty-images-2/'&gt;&lt;img loading="lazy" decoding="async" width="130" height="91" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/130x91/1796232944-GettyImages-2307279275.jpg" class="attachment-thumbnail size-thumbnail" alt="" /&gt;&lt;/a&gt;
- &lt;/div&gt;&lt;/figure&gt;&lt;figure class='gallery-item'&gt;
- &lt;div class='gallery-icon landscape'&gt;
- &lt;a href='https://www.ilpost.it/2026/12/02/foto-alluvioni-striscia-di-gaza/gaza-2-dicembre-ali-jadallah-anadolu-via-getty-images/'&gt;&lt;img loading="lazy" decoding="async" width="130" height="91" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/130x91/1796232938-GettyImages-2307279236.jpg" class="attachment-thumbnail size-thumbnail" alt="" srcset="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/130x91/1796232938-GettyImages-2307279236.jpg 130w, https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/400x276/1796232938-GettyImages-2307279236.jpg 400w, https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/768x529/1796232938-GettyImages-2307279236.jpg 768w, https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/800x551/1796232938-GettyImages-2307279236.jpg 800w, https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/1796232938-GettyImages-2307279236.jpg 980w" sizes="(max-width: 130px) 100vw, 130px" /&gt;&lt;/a&gt;
- &lt;/div&gt;&lt;/figure&gt;&lt;figure class='gallery-item'&gt;
- &lt;div class='gallery-icon landscape'&gt;
- &lt;a href='https://www.ilpost.it/2026/12/02/foto-alluvioni-striscia-di-gaza/gaza-2-dicembre-ali-jadallah-anadolu-via-getty-images-3/'&gt;&lt;img loading="lazy" decoding="async" width="130" height="91" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/130x91/1796232950-GettyImages-2307279305.jpg" class="attachment-thumbnail size-thumbnail" alt="" /&gt;&lt;/a&gt;
- &lt;/div&gt;&lt;/figure&gt;&lt;figure class='gallery-item'&gt;
- &lt;div class='gallery-icon landscape'&gt;
- &lt;a href='https://www.ilpost.it/2026/12/02/foto-alluvioni-striscia-di-gaza/gaza-2-dicembre-ali-jadallah-anadolu-via-getty-images-4/'&gt;&lt;img loading="lazy" decoding="async" width="130" height="91" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/130x91/1796232957-GettyImages-2307279610.jpg" class="attachment-thumbnail size-thumbnail" alt="" /&gt;&lt;/a&gt;
- &lt;/div&gt;&lt;/figure&gt;&lt;figure class='gallery-item'&gt;
- &lt;div class='gallery-icon landscape'&gt;
- &lt;a href='https://www.ilpost.it/2026/12/02/foto-alluvioni-striscia-di-gaza/gettyimages-2307282489/'&gt;&lt;img loading="lazy" decoding="async" width="130" height="91" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/130x91/1796232977-GettyImages-2307282489.jpg" class="attachment-thumbnail size-thumbnail" alt="" /&gt;&lt;/a&gt;
- &lt;/div&gt;&lt;/figure&gt;&lt;figure class='gallery-item'&gt;
- &lt;div class='gallery-icon landscape'&gt;
- &lt;a href='https://www.ilpost.it/2026/12/02/foto-alluvioni-striscia-di-gaza/ilpost_20261202175544422_bdb5a3eebb7cdbc3200a8fb0a218d832/'&gt;&lt;img loading="lazy" decoding="async" width="130" height="91" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/130x91/1796232990-ilpost_20261202175544422_bdb5a3eebb7cdbc3200a8fb0a218d832.jpg" class="attachment-thumbnail size-thumbnail" alt="" srcset="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/130x91/1796232990-ilpost_20261202175544422_bdb5a3eebb7cdbc3200a8fb0a218d832.jpg 130w, https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/400x278/1796232990-ilpost_20261202175544422_bdb5a3eebb7cdbc3200a8fb0a218d832.jpg 400w, https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/680x473/1796232990-ilpost_20261202175544422_bdb5a3eebb7cdbc3200a8fb0a218d832.jpg 680w, https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/768x534/1796232990-ilpost_20261202175544422_bdb5a3eebb7cdbc3200a8fb0a218d832.jpg 768w, https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/800x557/1796232990-ilpost_20261202175544422_bdb5a3eebb7cdbc3200a8fb0a218d832.jpg 800w, https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/1796232990-ilpost_20261202175544422_bdb5a3eebb7cdbc3200a8fb0a218d832.jpg 980w" sizes="(max-width: 130px) 100vw, 130px" /&gt;&lt;/a&gt;
- &lt;/div&gt;&lt;/figure&gt;&lt;figure class='gallery-item'&gt;
- &lt;div class='gallery-icon landscape'&gt;
- &lt;a href='https://www.ilpost.it/2026/12/02/foto-alluvioni-striscia-di-gaza/ilpost_20261202175554366_ff9a9fdf79888202661025a4bba0d048/'&gt;&lt;img loading="lazy" decoding="async" width="130" height="91" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/130x91/1796232997-ilpost_20261202175554366_ff9a9fdf79888202661025a4bba0d048.jpg" class="attachment-thumbnail size-thumbnail" alt="" /&gt;&lt;/a&gt;
- &lt;/div&gt;&lt;/figure&gt;&lt;figure class='gallery-item'&gt;
- &lt;div class='gallery-icon landscape'&gt;
- &lt;a href='https://www.ilpost.it/2026/12/02/foto-alluvioni-striscia-di-gaza/ilpost_20261202175648807_a922d9d6228c9be234fe0a7d34e2d7c8/'&gt;&lt;img loading="lazy" decoding="async" width="130" height="91" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/130x91/1796233011-ilpost_20261202175648807_a922d9d6228c9be234fe0a7d34e2d7c8.jpg" class="attachment-thumbnail size-thumbnail" alt="" /&gt;&lt;/a&gt;
- &lt;/div&gt;&lt;/figure&gt;&lt;figure class='gallery-item'&gt;
- &lt;div class='gallery-icon landscape'&gt;
- &lt;a href='https://www.ilpost.it/2026/12/02/foto-alluvioni-striscia-di-gaza/ilpost_20261202175602643_6e02e27986349bfb0a2a8e089126980d/'&gt;&lt;img loading="lazy" decoding="async" width="130" height="91" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/130x91/1796233004-ilpost_20261202175602643_6e02e27986349bfb0a2a8e089126980d.jpg" class="attachment-thumbnail size-thumbnail" alt="" /&gt;&lt;/a&gt;
- &lt;/div&gt;&lt;/figure&gt;&lt;figure class='gallery-item'&gt;
- &lt;div class='gallery-icon landscape'&gt;
- &lt;a href='https://www.ilpost.it/2026/12/02/foto-alluvioni-striscia-di-gaza/ilpost_20261202175720852_11ff53ffddcf48fa70aed15ef09c12b6/'&gt;&lt;img loading="lazy" decoding="async" width="130" height="91" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/130x91/1796233025-ilpost_20261202175720852_11ff53ffddcf48fa70aed15ef09c12b6.jpg" class="attachment-thumbnail size-thumbnail" alt="" /&gt;&lt;/a&gt;
- &lt;/div&gt;&lt;/figure&gt;&lt;figure class='gallery-item'&gt;
- &lt;div class='gallery-icon landscape'&gt;
- &lt;a href='https://www.ilpost.it/2026/12/02/foto-alluvioni-striscia-di-gaza/gaza-2-dicembre-hashem-zimmo-zuma-ansa-2/'&gt;&lt;img loading="lazy" decoding="async" width="130" height="91" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/130x91/1796233032-ilpost_20261202175746854_913ddb73cc670112d272e208841f7b4b.jpg" class="attachment-thumbnail size-thumbnail" alt="" /&gt;&lt;/a&gt;
- &lt;/div&gt;&lt;/figure&gt;&lt;figure class='gallery-item'&gt;
- &lt;div class='gallery-icon landscape'&gt;
- &lt;a href='https://www.ilpost.it/2026/12/02/foto-alluvioni-striscia-di-gaza/gaza-2-dicembre-2026-epa-mohammed-saber-ansa/'&gt;&lt;img loading="lazy" decoding="async" width="130" height="91" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/130x91/1796233046-ilpost_20261202175834847_9a64dfdb49b987303bfb3cc99bd4a6a3.jpg" class="attachment-thumbnail size-thumbnail" alt="" /&gt;&lt;/a&gt;
- &lt;/div&gt;&lt;/figure&gt;&lt;figure class='gallery-item'&gt;
- &lt;div class='gallery-icon landscape'&gt;
- &lt;a href='https://www.ilpost.it/2026/12/02/foto-alluvioni-striscia-di-gaza/gaza-2-dicembre-2026-mohammed-salha-apa-images-via-zuma-ansa/'&gt;&lt;img loading="lazy" decoding="async" width="130" height="91" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/130x91/1796233084-ilpost_20261202180141465_6c34124a193f0791f90d10a8ce47da46.jpg" class="attachment-thumbnail size-thumbnail" alt="" /&gt;&lt;/a&gt;
- &lt;/div&gt;&lt;/figure&gt;&lt;figure class='gallery-item'&gt;
- &lt;div class='gallery-icon landscape'&gt;
- &lt;a href='https://www.ilpost.it/2026/12/02/foto-alluvioni-striscia-di-gaza/gaza-2-dicembre-hashem-zimmo-zuma-ansa-3/'&gt;&lt;img loading="lazy" decoding="async" width="130" height="91" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/130x91/1796233039-ilpost_20261202175822264_b5c3b15c0572fb608d0ac55ea38a4a3f.jpg" class="attachment-thumbnail size-thumbnail" alt="" /&gt;&lt;/a&gt;
- &lt;/div&gt;&lt;/figure&gt;&lt;figure class='gallery-item'&gt;
- &lt;div class='gallery-icon landscape'&gt;
- &lt;a href='https://www.ilpost.it/2026/12/02/foto-alluvioni-striscia-di-gaza/ilpost_20261202175903357_a38a836f847f0313664385dcb086c618/'&gt;&lt;img loading="lazy" decoding="async" width="130" height="91" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/130x91/1796233052-ilpost_20261202175903357_a38a836f847f0313664385dcb086c618.jpg" class="attachment-thumbnail size-thumbnail" alt="" /&gt;&lt;/a&gt;
- &lt;/div&gt;&lt;/figure&gt;&lt;figure class='gallery-item'&gt;
- &lt;div class='gallery-icon landscape'&gt;
- &lt;a href='https://www.ilpost.it/2026/12/02/foto-alluvioni-striscia-di-gaza/gaza-2-dicembre-2026-ramez-habboub-abaca-ansa-2/'&gt;&lt;img loading="lazy" decoding="async" width="130" height="91" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/130x91/1796233065-ilpost_20261202175950343_b55a1bf7959fc21fae07e8fb0f0095cc.jpg" class="attachment-thumbnail size-thumbnail" alt="" /&gt;&lt;/a&gt;
- &lt;/div&gt;&lt;/figure&gt;&lt;figure class='gallery-item'&gt;
- &lt;div class='gallery-icon landscape'&gt;
- &lt;a href='https://www.ilpost.it/2026/12/02/foto-alluvioni-striscia-di-gaza/gaza-2-dicembre-2026-ramez-habboub-abaca-ansa/'&gt;&lt;img loading="lazy" decoding="async" width="130" height="91" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/130x91/1796233059-ilpost_20261202175935370_42e4278cb5d50a07ab6be683eecd80c5.jpg" class="attachment-thumbnail size-thumbnail" alt="" /&gt;&lt;/a&gt;
- &lt;/div&gt;&lt;/figure&gt;&lt;figure class='gallery-item'&gt;
- &lt;div class='gallery-icon landscape'&gt;
- &lt;a href='https://www.ilpost.it/2026/12/02/foto-alluvioni-striscia-di-gaza/ilpost_20261202180027547_fccfed609ead4a2295bd2092b5f438ae/'&gt;&lt;img loading="lazy" decoding="async" width="130" height="91" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/130x91/1796233078-ilpost_20261202180027547_fccfed609ead4a2295bd2092b5f438ae.jpg" class="attachment-thumbnail size-thumbnail" alt="" /&gt;&lt;/a&gt;
- &lt;/div&gt;&lt;/figure&gt;&lt;figure class='gallery-item'&gt;
- &lt;div class='gallery-icon landscape'&gt;
- &lt;a href='https://www.ilpost.it/2026/12/02/foto-alluvioni-striscia-di-gaza/ilpost_20261202180011648_01a648890095cadc678f63d47a627365/'&gt;&lt;img loading="lazy" decoding="async" width="130" height="91" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/130x91/1796233071-ilpost_20261202180011648_01a648890095cadc678f63d47a627365.jpg" class="attachment-thumbnail size-thumbnail" alt="" /&gt;&lt;/a&gt;
- &lt;/div&gt;&lt;/figure&gt;&lt;/div&gt;&lt;!-- FINE DIV GALLERY --&gt;
-
-</description>
+ &lt;/div&gt;&lt;div class="gallery galleryid-3748635 gallery-columns-5 gallery-size-thumbnail" id="gallery-2"&gt;&lt;figure class="gallery-item"&gt;
+ &lt;div class="gallery-icon landscape"&gt;
+ &lt;a href="https://www.ilpost.it/2026/12/02/foto-alluvioni-striscia-di-gaza/gaza-2-dicembre-2026-ap-photo-jehad-alshrafi/"&gt;&lt;img alt="" class="attachment-thumbnail size-thumbnail" height="91" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/130x91/1796232906-AP26336430448622.jpg" width="130" /&gt;&lt;/a&gt;
+ &lt;/div&gt;&lt;/figure&gt;&lt;figure class="gallery-item"&gt;
+ &lt;div class="gallery-icon landscape"&gt;
+ &lt;a href="https://www.ilpost.it/2026/12/02/foto-alluvioni-striscia-di-gaza/nel-campo-profughi-di-khan-yunis-2-dicembre-2026-reuters-ramadan-abed/"&gt;&lt;img alt="" class="attachment-thumbnail size-thumbnail" height="91" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/130x91/1796232893-2026-12-02T112524Z_511236519_RC2LZOALDQP9_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA.jpg" width="130" /&gt;&lt;/a&gt;
+ &lt;/div&gt;&lt;/figure&gt;&lt;figure class="gallery-item"&gt;
+ &lt;div class="gallery-icon landscape"&gt;
+ &lt;a href="https://www.ilpost.it/2026/12/02/foto-alluvioni-striscia-di-gaza/2026-12-02t121542z_2123399330_rc2lzoafpkd5_rtrmadp_3_israel-palestinians-gaza/"&gt;&lt;img alt="" class="attachment-thumbnail size-thumbnail" height="91" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/130x91/1796232900-2026-12-02T121542Z_2123399330_RC2LZOAFPKD5_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA.jpg" width="130" /&gt;&lt;/a&gt;
+ &lt;/div&gt;&lt;/figure&gt;&lt;figure class="gallery-item"&gt;
+ &lt;div class="gallery-icon landscape"&gt;
+ &lt;a href="https://www.ilpost.it/2026/12/02/foto-alluvioni-striscia-di-gaza/gaza-2-dicembre-2026-ap-photo-jehad-alshrafi-2/"&gt;&lt;img alt="" class="attachment-thumbnail size-thumbnail" height="91" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/130x91/1796232913-AP26336430478922.jpg" width="130" /&gt;&lt;/a&gt;
+ &lt;/div&gt;&lt;/figure&gt;&lt;figure class="gallery-item"&gt;
+ &lt;div class="gallery-icon landscape"&gt;
+ &lt;a href="https://www.ilpost.it/2026/12/02/foto-alluvioni-striscia-di-gaza/nel-campo-profughi-di-khan-yunis-2-dicembre-2026-ap-photo-abdel-kareem-hana-3/"&gt;&lt;img alt="" class="attachment-thumbnail size-thumbnail" height="91" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/130x91/1796232932-AP26336530808558.jpg" width="130" /&gt;&lt;/a&gt;
+ &lt;/div&gt;&lt;/figure&gt;&lt;figure class="gallery-item"&gt;
+ &lt;div class="gallery-icon landscape"&gt;
+ &lt;a href="https://www.ilpost.it/2026/12/02/foto-alluvioni-striscia-di-gaza/nel-campo-profughi-di-khan-yunis-2-dicembre-2026-ap-photo-abdel-kareem-hana/"&gt;&lt;img alt="" class="attachment-thumbnail size-thumbnail" height="91" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/130x91/1796232920-AP26336530761134.jpg" width="130" /&gt;&lt;/a&gt;
+ &lt;/div&gt;&lt;/figure&gt;&lt;figure class="gallery-item"&gt;
+ &lt;div class="gallery-icon landscape"&gt;
+ &lt;a href="https://www.ilpost.it/2026/12/02/foto-alluvioni-striscia-di-gaza/gaza-2-dicembre-ali-jadallah-anadolu-via-getty-images-2/"&gt;&lt;img alt="" class="attachment-thumbnail size-thumbnail" height="91" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/130x91/1796232944-GettyImages-2307279275.jpg" width="130" /&gt;&lt;/a&gt;
+ &lt;/div&gt;&lt;/figure&gt;&lt;figure class="gallery-item"&gt;
+ &lt;div class="gallery-icon landscape"&gt;
+ &lt;a href="https://www.ilpost.it/2026/12/02/foto-alluvioni-striscia-di-gaza/gaza-2-dicembre-ali-jadallah-anadolu-via-getty-images/"&gt;&lt;img alt="" class="attachment-thumbnail size-thumbnail" height="91" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/130x91/1796232938-GettyImages-2307279236.jpg" width="130" /&gt;&lt;/a&gt;
+ &lt;/div&gt;&lt;/figure&gt;&lt;figure class="gallery-item"&gt;
+ &lt;div class="gallery-icon landscape"&gt;
+ &lt;a href="https://www.ilpost.it/2026/12/02/foto-alluvioni-striscia-di-gaza/gaza-2-dicembre-ali-jadallah-anadolu-via-getty-images-3/"&gt;&lt;img alt="" class="attachment-thumbnail size-thumbnail" height="91" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/130x91/1796232950-GettyImages-2307279305.jpg" width="130" /&gt;&lt;/a&gt;
+ &lt;/div&gt;&lt;/figure&gt;&lt;figure class="gallery-item"&gt;
+ &lt;div class="gallery-icon landscape"&gt;
+ &lt;a href="https://www.ilpost.it/2026/12/02/foto-alluvioni-striscia-di-gaza/gaza-2-dicembre-ali-jadallah-anadolu-via-getty-images-4/"&gt;&lt;img alt="" class="attachment-thumbnail size-thumbnail" height="91" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/130x91/1796232957-GettyImages-2307279610.jpg" width="130" /&gt;&lt;/a&gt;
+ &lt;/div&gt;&lt;/figure&gt;&lt;figure class="gallery-item"&gt;
+ &lt;div class="gallery-icon landscape"&gt;
+ &lt;a href="https://www.ilpost.it/2026/12/02/foto-alluvioni-striscia-di-gaza/gettyimages-2307282489/"&gt;&lt;img alt="" class="attachment-thumbnail size-thumbnail" height="91" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/130x91/1796232977-GettyImages-2307282489.jpg" width="130" /&gt;&lt;/a&gt;
+ &lt;/div&gt;&lt;/figure&gt;&lt;figure class="gallery-item"&gt;
+ &lt;div class="gallery-icon landscape"&gt;
+ &lt;a href="https://www.ilpost.it/2026/12/02/foto-alluvioni-striscia-di-gaza/ilpost_20261202175544422_bdb5a3eebb7cdbc3200a8fb0a218d832/"&gt;&lt;img alt="" class="attachment-thumbnail size-thumbnail" height="91" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/130x91/1796232990-ilpost_20261202175544422_bdb5a3eebb7cdbc3200a8fb0a218d832.jpg" width="130" /&gt;&lt;/a&gt;
+ &lt;/div&gt;&lt;/figure&gt;&lt;figure class="gallery-item"&gt;
+ &lt;div class="gallery-icon landscape"&gt;
+ &lt;a href="https://www.ilpost.it/2026/12/02/foto-alluvioni-striscia-di-gaza/ilpost_20261202175554366_ff9a9fdf79888202661025a4bba0d048/"&gt;&lt;img alt="" class="attachment-thumbnail size-thumbnail" height="91" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/130x91/1796232997-ilpost_20261202175554366_ff9a9fdf79888202661025a4bba0d048.jpg" width="130" /&gt;&lt;/a&gt;
+ &lt;/div&gt;&lt;/figure&gt;&lt;figure class="gallery-item"&gt;
+ &lt;div class="gallery-icon landscape"&gt;
+ &lt;a href="https://www.ilpost.it/2026/12/02/foto-alluvioni-striscia-di-gaza/ilpost_20261202175648807_a922d9d6228c9be234fe0a7d34e2d7c8/"&gt;&lt;img alt="" class="attachment-thumbnail size-thumbnail" height="91" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/130x91/1796233011-ilpost_20261202175648807_a922d9d6228c9be234fe0a7d34e2d7c8.jpg" width="130" /&gt;&lt;/a&gt;
+ &lt;/div&gt;&lt;/figure&gt;&lt;figure class="gallery-item"&gt;
+ &lt;div class="gallery-icon landscape"&gt;
+ &lt;a href="https://www.ilpost.it/2026/12/02/foto-alluvioni-striscia-di-gaza/ilpost_20261202175602643_6e02e27986349bfb0a2a8e089126980d/"&gt;&lt;img alt="" class="attachment-thumbnail size-thumbnail" height="91" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/130x91/1796233004-ilpost_20261202175602643_6e02e27986349bfb0a2a8e089126980d.jpg" width="130" /&gt;&lt;/a&gt;
+ &lt;/div&gt;&lt;/figure&gt;&lt;figure class="gallery-item"&gt;
+ &lt;div class="gallery-icon landscape"&gt;
+ &lt;a href="https://www.ilpost.it/2026/12/02/foto-alluvioni-striscia-di-gaza/ilpost_20261202175720852_11ff53ffddcf48fa70aed15ef09c12b6/"&gt;&lt;img alt="" class="attachment-thumbnail size-thumbnail" height="91" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/130x91/1796233025-ilpost_20261202175720852_11ff53ffddcf48fa70aed15ef09c12b6.jpg" width="130" /&gt;&lt;/a&gt;
+ &lt;/div&gt;&lt;/figure&gt;&lt;figure class="gallery-item"&gt;
+ &lt;div class="gallery-icon landscape"&gt;
+ &lt;a href="https://www.ilpost.it/2026/12/02/foto-alluvioni-striscia-di-gaza/gaza-2-dicembre-hashem-zimmo-zuma-ansa-2/"&gt;&lt;img alt="" class="attachment-thumbnail size-thumbnail" height="91" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/130x91/1796233032-ilpost_20261202175746854_913ddb73cc670112d272e208841f7b4b.jpg" width="130" /&gt;&lt;/a&gt;
+ &lt;/div&gt;&lt;/figure&gt;&lt;figure class="gallery-item"&gt;
+ &lt;div class="gallery-icon landscape"&gt;
+ &lt;a href="https://www.ilpost.it/2026/12/02/foto-alluvioni-striscia-di-gaza/gaza-2-dicembre-2026-epa-mohammed-saber-ansa/"&gt;&lt;img alt="" class="attachment-thumbnail size-thumbnail" height="91" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/130x91/1796233046-ilpost_20261202175834847_9a64dfdb49b987303bfb3cc99bd4a6a3.jpg" width="130" /&gt;&lt;/a&gt;
+ &lt;/div&gt;&lt;/figure&gt;&lt;figure class="gallery-item"&gt;
+ &lt;div class="gallery-icon landscape"&gt;
+ &lt;a href="https://www.ilpost.it/2026/12/02/foto-alluvioni-striscia-di-gaza/gaza-2-dicembre-2026-mohammed-salha-apa-images-via-zuma-ansa/"&gt;&lt;img alt="" class="attachment-thumbnail size-thumbnail" height="91" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/130x91/1796233084-ilpost_20261202180141465_6c34124a193f0791f90d10a8ce47da46.jpg" width="130" /&gt;&lt;/a&gt;
+ &lt;/div&gt;&lt;/figure&gt;&lt;figure class="gallery-item"&gt;
+ &lt;div class="gallery-icon landscape"&gt;
+ &lt;a href="https://www.ilpost.it/2026/12/02/foto-alluvioni-striscia-di-gaza/gaza-2-dicembre-hashem-zimmo-zuma-ansa-3/"&gt;&lt;img alt="" class="attachment-thumbnail size-thumbnail" height="91" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/130x91/1796233039-ilpost_20261202175822264_b5c3b15c0572fb608d0ac55ea38a4a3f.jpg" width="130" /&gt;&lt;/a&gt;
+ &lt;/div&gt;&lt;/figure&gt;&lt;figure class="gallery-item"&gt;
+ &lt;div class="gallery-icon landscape"&gt;
+ &lt;a href="https://www.ilpost.it/2026/12/02/foto-alluvioni-striscia-di-gaza/ilpost_20261202175903357_a38a836f847f0313664385dcb086c618/"&gt;&lt;img alt="" class="attachment-thumbnail size-thumbnail" height="91" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/130x91/1796233052-ilpost_20261202175903357_a38a836f847f0313664385dcb086c618.jpg" width="130" /&gt;&lt;/a&gt;
+ &lt;/div&gt;&lt;/figure&gt;&lt;figure class="gallery-item"&gt;
+ &lt;div class="gallery-icon landscape"&gt;
+ &lt;a href="https://www.ilpost.it/2026/12/02/foto-alluvioni-striscia-di-gaza/gaza-2-dicembre-2026-ramez-habboub-abaca-ansa-2/"&gt;&lt;img alt="" class="attachment-thumbnail size-thumbnail" height="91" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/130x91/1796233065-ilpost_20261202175950343_b55a1bf7959fc21fae07e8fb0f0095cc.jpg" width="130" /&gt;&lt;/a&gt;
+ &lt;/div&gt;&lt;/figure&gt;&lt;figure class="gallery-item"&gt;
+ &lt;div class="gallery-icon landscape"&gt;
+ &lt;a href="https://www.ilpost.it/2026/12/02/foto-alluvioni-striscia-di-gaza/gaza-2-dicembre-2026-ramez-habboub-abaca-ansa/"&gt;&lt;img alt="" class="attachment-thumbnail size-thumbnail" height="91" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/130x91/1796233059-ilpost_20261202175935370_42e4278cb5d50a07ab6be683eecd80c5.jpg" width="130" /&gt;&lt;/a&gt;
+ &lt;/div&gt;&lt;/figure&gt;&lt;figure class="gallery-item"&gt;
+ &lt;div class="gallery-icon landscape"&gt;
+ &lt;a href="https://www.ilpost.it/2026/12/02/foto-alluvioni-striscia-di-gaza/ilpost_20261202180027547_fccfed609ead4a2295bd2092b5f438ae/"&gt;&lt;img alt="" class="attachment-thumbnail size-thumbnail" height="91" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/130x91/1796233078-ilpost_20261202180027547_fccfed609ead4a2295bd2092b5f438ae.jpg" width="130" /&gt;&lt;/a&gt;
+ &lt;/div&gt;&lt;/figure&gt;&lt;figure class="gallery-item"&gt;
+ &lt;div class="gallery-icon landscape"&gt;
+ &lt;a href="https://www.ilpost.it/2026/12/02/foto-alluvioni-striscia-di-gaza/ilpost_20261202180011648_01a648890095cadc678f63d47a627365/"&gt;&lt;img alt="" class="attachment-thumbnail size-thumbnail" height="91" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/02/130x91/1796233071-ilpost_20261202180011648_01a648890095cadc678f63d47a627365.jpg" width="130" /&gt;&lt;/a&gt;
+ &lt;/div&gt;&lt;/figure&gt;&lt;/div&gt;&lt;!-- FINE DIV GALLERY --&gt;</description>
       <guid isPermaLink="false">https://www.ilpost.it/2026/12/02/foto-alluvioni-striscia-di-gaza</guid>
-      <pubDate>Wed, 02 Dec 2026 19:14:57 +0100</pubDate>
+      <pubDate>Wed, 02 Dec 2026 18:14:57 +0000</pubDate>
       <dc:creator>Alessia Mutti</dc:creator>
     </item>
     <item>
