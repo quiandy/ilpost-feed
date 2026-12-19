@@ -7,52 +7,48 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Sat, 19 Dec 2026 17:01:07 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 18:01:03 +0000</lastBuildDate>
     <item>
       <title>Anthropic vuole limitare Claude per evitare che acceleri lo sviluppo delle AI</title>
       <link>https://www.ilpost.it/2026/12/19/anthropic-limitazione-sviluppo-intelligenza-artificiale</link>
-      <description>&lt;p&gt;&lt;img src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/19/1797695777-AP26323662108468.jpg" alt="" /&gt;&lt;/p&gt;
+      <description>&lt;p&gt;&lt;img alt="" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/19/1797695777-AP26323662108468.jpg" /&gt;&lt;/p&gt;
 &lt;p&gt;La società statunitense Anthropic, famosa per il chatbot Claude, ha deciso di limitare le capacità dei suoi modelli più avanzati, in modo che non possano essere usati per costruire nuove intelligenze artificiali (AI). A partire dal prossimo modello della serie Opus, Claude rifiuterà le richieste che riguardano il cosiddetto &amp;#8220;preaddestramento&amp;#8221;, cioè la fase in cui un modello si allena sui dati e viene costruito.&lt;/p&gt;
 &lt;p&gt;La decisione nasce dalla preoccupazione che i modelli più avanzati possano accelerare da soli lo sviluppo delle AI, condivisa quest&amp;#8217;anno da numerosi esperti, compreso il CEO di Anthropic, &lt;a href="https://www.ilpost.it/2026/12/15/dario-amodei-persona-dellai/"&gt;Dario Amodei&lt;/a&gt;. Un progresso di questo tipo renderebbe più difficile mantenere il controllo su queste tecnologie e potrebbe permettere di creare sistemi molto potenti senza adeguate protezioni contro usi pericolosi, come gli attacchi informatici e lo sviluppo di armi biologiche.&lt;/p&gt;
-&lt;p&gt;Con le nuove &lt;a href="https://www.anthropic.com/news/expanding-safeguards-ai-research"&gt;limitazioni&lt;/a&gt;, Claude non fornirà, per esempio, informazioni sui dati da usare, sulla progettazione dei modelli o sui metodi per renderne più veloce ed efficiente l’addestramento. Le richieste di questo tipo saranno reindirizzate a una versione precedente e meno potente di Claude. Le restrizioni non varranno però per i modelli che Anthropic usa per le proprie ricerche: l’azienda sostiene di poter controllare la diffusione delle loro scoperte e, se necessario, rallentarne lo sviluppo.&lt;/p&gt;
-</description>
+&lt;p&gt;Con le nuove &lt;a href="https://www.anthropic.com/news/expanding-safeguards-ai-research"&gt;limitazioni&lt;/a&gt;, Claude non fornirà, per esempio, informazioni sui dati da usare, sulla progettazione dei modelli o sui metodi per renderne più veloce ed efficiente l’addestramento. Le richieste di questo tipo saranno reindirizzate a una versione precedente e meno potente di Claude. Le restrizioni non varranno però per i modelli che Anthropic usa per le proprie ricerche: l’azienda sostiene di poter controllare la diffusione delle loro scoperte e, se necessario, rallentarne lo sviluppo.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.ilpost.it/2026/12/19/anthropic-limitazione-sviluppo-intelligenza-artificiale</guid>
-      <pubDate>Sat, 19 Dec 2026 17:26:42 +0100</pubDate>
+      <pubDate>Sat, 19 Dec 2026 16:26:42 +0000</pubDate>
       <dc:creator>Il Post</dc:creator>
     </item>
     <item>
       <title>La rotta migratoria del Mediterraneo è diventata ancora più pericolosa</title>
       <link>https://www.ilpost.it/2026/12/19/rotta-mediterraneo-numero-arrivi-morti</link>
       <description>&lt;p&gt;&lt;em&gt;Gli arrivi via mare in Italia si sono dimezzati in un anno, ma la quantità di morti è rimasta la stessa&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/19/1797695887-AP22223378130484.jpg" alt="" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt="" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/19/1797695887-AP22223378130484.jpg" /&gt;&lt;/p&gt;
 &lt;p&gt;Il grave naufragio di venerdì a Lampedusa ha causato la morte di almeno 19 persone migranti: quest&amp;#8217;anno sono stati oltre 1.200 i morti e i dispersi lungo la rotta del Mediterraneo centrale, che parte dalla Libia e dalla Tunisia e arriva sulle coste italiane. È una cifra simile a quella dell&amp;#8217;anno scorso, mentre il numero degli arrivi è più che dimezzato.&lt;/p&gt;
 &lt;p&gt;Arrivano quindi in Italia molti meno migranti via mare, ma il numero delle persone che muoiono nel tentativo di compiere la traversata resta più o meno lo stesso. Significa che i viaggi sono diventati ancora più pericolosi.&lt;/p&gt;
 &lt;p&gt;Secondo i dati dell&amp;#8217;UNHCR, l&amp;#8217;agenzia delle Nazioni Unite per i rifugiati, gli arrivi sulle coste italiane dal 1 gennaio al 13 dicembre 2026 &lt;a href="https://data.unhcr.org/en/situations/europe-sea-arrivals/location/24521"&gt;sono stati&lt;/a&gt; poco meno di 30mila: nello stesso periodo nel 2025 erano stati circa 65mila (e 66.316 al 31 dicembre). Gli arrivi si sono quindi più che dimezzati. Erano ancora molti di più nel 2023, quando furono oltre 157mila.&lt;/p&gt;
-&lt;fe_component name="htmlembed" id="209"&gt;&lt;/fe_component&gt;
+
 &lt;p&gt;La riduzione degli sbarchi è stata però ottenuta a costo di maggiori sofferenze per le persone migranti che cercano di partire dalle coste dell’Africa settentrionale. Le persone intercettate in mare dalla cosiddetta Guardia costiera libica &lt;a href="https://www.ilpost.it/2024/10/06/accordi-europa-fermare-partenze-migranti/"&gt;finiscono infatti spesso nei centri di detenzione&lt;/a&gt;, dove secondo diversi rapporti dell’ONU vengono &lt;a href="https://www.ilpost.it/2025/03/22/al-kikli-visita-italia/"&gt;torturate e stuprate&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Il numero delle persone morte &lt;a href="https://missingmigrants.iom.int/region/mediterranean?region_incident=All&amp;amp;route=3861&amp;amp;month=All&amp;amp;incident_date%5Bmin%5D=&amp;amp;incident_date%5Bmax%5D="&gt;non è calato&lt;/a&gt; in modo proporzionale agli arrivi, e rispetto allo scorso anno è rimasto pressoché identico: erano 1.211 nello stesso periodo dell&amp;#8217;anno. Il tasso di mortalità nel 2026 è stato il più alto dal 2021, pari al 2 per cento, contro l&amp;#8217;1,4 per cento del 2025.&lt;/p&gt;
 &lt;p&gt;Tutte queste cifre sono statistiche incomplete, perché considerano solo i naufragi e gli arrivi registrati e non possono tenere conto delle imbarcazioni di cui non si ha notizia.&lt;/p&gt;
-&lt;fe_component name="htmlembed" id="208"&gt;&lt;/fe_component&gt;
+
 &lt;p&gt;L&amp;#8217;aumento della mortalità può essere il risultato delle politiche attuate per ridurre gli arrivi: l&amp;#8217;approccio sempre più aggressivo delle Guardie costiere libiche e tunisine e il cinismo dei trafficanti spingono i migranti a provare la traversate in condizioni sempre più rischiose ed estreme. Le ong internazionali che operano nell&amp;#8217;area lamentano inoltre la mancanza di un sistema di soccorso coordinato a livello europeo, che permetta interventi rapidi e tempestivi.&lt;/p&gt;
 &lt;p&gt;Nel 2026 le navi delle ong impegnate in programmi di ricerca e salvataggio sono inoltre state sottoposte a 435 giorni complessivi di fermo amministrativo da parte del governo italiano, per violazioni delle procedure. Il fermo amministrativo, cioè il divieto per la nave di lasciare il porto, è stato imposto sulla base del codice di condotta per le ong approvato alla fine del 2022 dal governo di Giorgia Meloni con l’obiettivo di fatto di scoraggiare le loro operazioni.&lt;/p&gt;
 &lt;p&gt;Il codice di condotta &lt;a href="https://www.gazzettaufficiale.it/eli/id/2023/01/02/23G00001/sg#:~:text=Il%20transito%20e%20la%20sosta,applicazione%20delle%20sanzioni%20di%20cui"&gt;prevede&lt;/a&gt; che le navi delle ong si dirigano «senza ritardo» verso il porto assegnato loro dopo un’operazione di soccorso, e se non lo fanno possono subire multe e nei casi giudicati più gravi il fermo amministrativo. I porti assegnati sono quasi sempre molto lontani e impongono viaggi più lunghi. Questo ha fatto sì che ci siano meno imbarcazioni operative nei salvataggi e che meno migranti possano essere salvati.&lt;/p&gt;
-&lt;div class="ilpost_datawrapper loader" data-id="xVu7Y" data-height="400"&gt;&lt;/div&gt;
-</description>
+&lt;div class="ilpost_datawrapper loader"&gt;&lt;/div&gt;</description>
       <guid isPermaLink="false">https://www.ilpost.it/2026/12/19/rotta-mediterraneo-numero-arrivi-morti</guid>
-      <pubDate>Sat, 19 Dec 2026 17:24:40 +0100</pubDate>
+      <pubDate>Sat, 19 Dec 2026 16:24:40 +0000</pubDate>
       <dc:creator>Valerio Clari</dc:creator>
     </item>
     <item>
       <title>L’Ucraina ha incriminato un uomo per l’attentato in cui fu ucciso il generale Serhii Sirchenko</title>
       <link>https://www.ilpost.it/2026/12/19/indagini-attentato-morte-importante-generale-ucraino</link>
-      <description>&lt;p&gt;&lt;img src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/19/1797695416-AP26345394838693.jpg" alt="" /&gt;&lt;/p&gt;
+      <description>&lt;p&gt;&lt;img alt="" src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/19/1797695416-AP26345394838693.jpg" /&gt;&lt;/p&gt;
 &lt;p&gt;Sabato i servizi segreti ucraini (SBU) &lt;a href="https://ssu.gov.ua/novyny/sbu-zaochno-povidomyla-pro-pidozru-vykonavtsiu-teraktu-u-tsentri-kyieva-11-hrudnia"&gt;hanno comunicato&lt;/a&gt; di aver incriminato un uomo di 66 anni con l&amp;#8217;accusa di avere organizzato &lt;a href="https://www.ilpost.it/2026/12/11/esplosione-auto-kyiv-morti/"&gt;l&amp;#8217;attentato in cui lo scorso 11 dicembre&lt;/a&gt; era stato ucciso il generale Serhii Sirchenko, il più alto ufficiale dell&amp;#8217;esercito ucraino ucciso in un attentato in Ucraina dal 2014. La macchina era esplosa nel centro della capitale ucraina Kyiv e insieme a Sirchenko erano morti altri due militari e l&amp;#8217;autista. Al momento dell&amp;#8217;esplosione l&amp;#8217;autore dell&amp;#8217;attentato aveva già lasciato l&amp;#8217;Ucraina passando per la Polonia, da cui poi era stato portato in Bielorussia. Per questo è stato incriminato in contumacia.&lt;/p&gt;
 &lt;p&gt;Secondo l&amp;#8217;SBU il 66enne, che era nato nella regione russa di Tomsk e abitava nella regione ucraina di Donetsk, era stato reclutato dai servizi segreti russi. Su loro indicazione aveva portato la macchina prima in Ucraina e poi a Kyiv, con una bomba nel bagagliaio. Nell&amp;#8217;auto aveva anche installato un modulo GSM e un dispositivo di ascolto, che permettevano ai servizi russi di seguire gli spostamenti della macchina e di farla esplodere a distanza.&lt;/p&gt;
-&lt;p&gt;Sempre l&amp;#8217;SBU ha concluso che gli obiettivi dei servizi segreti russi erano propio alti ufficiali dell&amp;#8217;esercito ucraino: avevano inventato un forum internazionale dell&amp;#8217;industria della difesa e mandato loro inviti personali, per poi farli salire sulla macchina con il pretesto di accompagnarli all&amp;#8217;evento.&lt;/p&gt;
-&lt;fe_component name="htmlembed" id="164"&gt;&lt;/fe_component&gt;
-</description>
+&lt;p&gt;Sempre l&amp;#8217;SBU ha concluso che gli obiettivi dei servizi segreti russi erano propio alti ufficiali dell&amp;#8217;esercito ucraino: avevano inventato un forum internazionale dell&amp;#8217;industria della difesa e mandato loro inviti personali, per poi farli salire sulla macchina con il pretesto di accompagnarli all&amp;#8217;evento.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.ilpost.it/2026/12/19/indagini-attentato-morte-importante-generale-ucraino</guid>
-      <pubDate>Sat, 19 Dec 2026 17:07:06 +0100</pubDate>
+      <pubDate>Sat, 19 Dec 2026 16:07:06 +0000</pubDate>
       <dc:creator>Pietro Pianini</dc:creator>
     </item>
     <item>
